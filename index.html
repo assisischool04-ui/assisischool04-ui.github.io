@@ -26,6 +26,19 @@ section{padding:44px 0 4px}
 h2{font-size:28px;margin-bottom:16px;color:var(--navy)}
 h2::after{content:"";display:block;width:56px;height:4px;background:var(--gold);margin-top:8px}
 p{margin:0 0 14px;max-width:44em}
+.feature-list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin:0;padding:0;list-style:none}
+.feature-list li,.achievement-list li{background:var(--card);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.feature-list li{border-left:5px solid var(--gold)}
+.item-photo{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#e9e3d2;overflow:hidden;margin:0}
+.item-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.item-photo img:not([src]),.item-photo img[src=""]{display:none}
+.item-copy{padding:14px 16px}
+.feature-list strong,.achievement-list strong{display:block;color:var(--navy);margin-bottom:4px}
+.achievement-list{display:grid;gap:14px;margin:0;padding:0;list-style:none;counter-reset:achievement}
+.achievement-list li{padding:0}
+.achievement-list .item-copy{padding:16px 18px}
+.celebration{margin-top:20px;padding:18px 20px;background:#fff6dd;border-left:5px solid var(--gold)}
+.celebration p:last-child{margin-bottom:0}
 .gallery{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .g{position:relative;aspect-ratio:4/3;background:#e9e3d2;overflow:hidden;margin:0}
 .g::before{color:#8a8470}
@@ -38,7 +51,7 @@ footer{margin-top:44px;background:var(--navy);color:#d7e0e8;text-align:center;pa
 </head>
 <body>
 <nav aria-label="Menu"><div class="wrap">
-<a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#facilities">Our Facilities</a><a href="#achievements">Our Achievements</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
 </div></nav>
 
 <header>
@@ -46,7 +59,7 @@ footer{margin-top:44px;background:var(--navy);color:#d7e0e8;text-align:center;pa
 <h1>Assisi School For The Deaf</h1>
 <span class="place">Malaparambu</span>
 </div>
-<div class="hero"><img src="school.jpeg" alt="Assisi School For The Deaf building" onerror="this.remove()"></div>
+<div class="hero"><img src="images/school.jpg" alt="Assisi School For The Deaf building" onerror="this.remove()"></div>
 </header>
 
 <main class="wrap">
@@ -57,15 +70,40 @@ footer{margin-top:44px;background:var(--navy);color:#d7e0e8;text-align:center;pa
 <p>Along with academic learning, the school gives equal importance to extracurricular activities. As part of this initiative, students are provided with training in tailoring and painting. Various sports and recreational activities are also conducted to promote their physical and mental well-being. Through different clubs, the school organises important day celebrations, as well as various cultural, artistic and sports competitions, ensuring the all-round development of every student.</p>
 </section>
 
+<section id="facilities">
+<h2>Our Facilities</h2>
+<ul class="feature-list">
+<li><figure class="item-photo"><img src="images/facility-teachers.jpg" alt="Teachers supporting students" loading="lazy"></figure><div class="item-copy"><strong>Experienced &amp; Dedicated Teachers</strong>Committed educators providing quality education and individual attention to every student.</div></li>
+<li><figure class="item-photo"><img src="images/facility-hostel.jpg" alt="Comfortable student hostel" loading="lazy"></figure><div class="item-copy"><strong>Comfortable Hostel Facilities</strong>A safe, secure, and homely environment for students.</div></li>
+<li><figure class="item-photo"><img src="images/facility-speech-therapy.jpg" alt="Speech therapy session" loading="lazy"></figure><div class="item-copy"><strong>Professional Speech Therapy</strong>Specialized support to enhance students' speech, language, and communication skills.</div></li>
+<li><figure class="item-photo"><img src="images/facility-smart-classroom.jpg" alt="Modern smart classroom" loading="lazy"></figure><div class="item-copy"><strong>Modern Smart Classrooms</strong>Technology-enabled classrooms for interactive and engaging learning.</div></li>
+<li><figure class="item-photo"><img src="images/facility-computer-lab.jpg" alt="Students using computers in the computer lab" loading="lazy"></figure><div class="item-copy"><strong>Well-Equipped Computer Labs</strong>Modern computer facilities to develop students' digital skills and technical knowledge.</div></li>
+<li><figure class="item-photo"><img src="images/facility-science-labs.jpg" alt="Modern Physics, Chemistry and Computer laboratories" loading="lazy"></figure><div class="item-copy"><strong>Science Labs</strong>Modern, well-equipped Physics, Chemistry and Computer laboratories are available at the school.</div></li>
+</ul>
+</section>
+
+<section id="achievements">
+<h2>Our Achievements</h2>
+<ul class="achievement-list">
+<li><figure class="item-photo"><img src="images/achievement-chess.jpg" alt="Muhammad Nafid E.V. and chess championship" loading="lazy"></figure><div class="item-copy"><strong>National Chess Champion</strong>Muhammad Nafid E.V., a proud student of Assisi School, won the championship title at the 27th National Deaf Junior Chess Championship.</div></li>
+<li><figure class="item-photo"><img src="images/achievement-kalolsavam.jpg" alt="State Special School Kalolsavam 2025 award celebration" loading="lazy"></figure><div class="item-copy"><strong>State Special School Kalolsavam 2025</strong>Our school secured First Position with an outstanding 100 points at the State Special School Arts Festival 2025.</div></li>
+<li><figure class="item-photo"><img src="images/achievement-co-curricular.jpg" alt="Students participating in co-curricular activities" loading="lazy"></figure><div class="item-copy"><strong>Excellence in Co-curricular Activities</strong>Our students have consistently demonstrated outstanding performances in School Kalolsavam, Sports, and Science Fairs, bringing pride and recognition to our institution.</div></li>
+</ul>
+<div class="celebration">
+<strong>Celebrating Excellence, Inspiring Success!</strong>
+<p>We take pride in our students' achievements and remain committed to nurturing their talents, encouraging their potential, and helping them reach greater heights.</p>
+</div>
+</section>
+
 <section id="gallery">
 <h2>Image gallery</h2>
 <div class="gallery">
-<figure class="g"><img src="gallery1.jpg" alt="School photo 1" loading="lazy" onerror="this.remove()"></figure>
-<figure class="g"><img src="gallery2.jpg" alt="School photo 2" loading="lazy" onerror="this.remove()"></figure>
-<figure class="g"><img src="gallery3.jpg" alt="School photo 3" loading="lazy" onerror="this.remove()"></figure>
-<figure class="g"><img src="gallery4.jpg" alt="School photo 4" loading="lazy" onerror="this.remove()"></figure>
-<figure class="g"><img src="gallery5.jpg" alt="School photo 5" loading="lazy" onerror="this.remove()"></figure>
-<figure class="g"><img src="gallery6.jpeg" alt="School photo 6" loading="lazy" onerror="this.remove()"></figure>
+<figure class="g"><img src="images/gallery1.jpg" alt="School photo 1" loading="lazy" onerror="this.remove()"></figure>
+<figure class="g"><img src="images/gallery2.jpg" alt="School photo 2" loading="lazy" onerror="this.remove()"></figure>
+<figure class="g"><img src="images/gallery3.jpg" alt="School photo 3" loading="lazy" onerror="this.remove()"></figure>
+<figure class="g"><img src="images/gallery4.jpg" alt="School photo 4" loading="lazy" onerror="this.remove()"></figure>
+<figure class="g"><img src="images/gallery5.jpg" alt="School photo 5" loading="lazy" onerror="this.remove()"></figure>
+<figure class="g"><img src="images/gallery6.jpg" alt="School photo 6" loading="lazy" onerror="this.remove()"></figure>
 </div>
 </section>
 
@@ -85,3 +123,4 @@ footer{margin-top:44px;background:var(--navy);color:#d7e0e8;text-align:center;pa
 <footer>&copy; Assisi School For The Deaf, Malaparambu</footer>
 </body>
 </html>
+
